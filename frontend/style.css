@@ -1,0 +1,43 @@
+body {
+    background-color: #393E46;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100dvh;
+    margin: 0;
+}
+
+#title {
+    color: #F4CE14;
+}
+
+#title-description {
+    color: #F4CE14;
+}
+
+#tasks {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+#task-buttons{
+    display: flex;
+    justify-content: space-between;
+}
+
+#add-task{
+    background-color: rgb(22, 163, 74);
+}
+
+#delete-all{
+    background-color: rgb(220, 38, 38);
+}
+
+#taskbox {
+    border: 2px solid white;
+    flex: 1;
+    margin-bottom: 20px;
+}
+
