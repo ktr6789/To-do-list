@@ -5,6 +5,11 @@ body {
     flex-direction: column;
     height: 100dvh;
     margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+button {
+    font-family: inherit;
 }
 
 #title {
@@ -31,8 +36,16 @@ body {
     background-color: rgb(22, 163, 74);
 }
 
+#add-task:hover{
+    background-color: rgba(22, 163, 74, 0.415);
+}
+
 #delete-all{
     background-color: rgb(220, 38, 38);
+}
+
+#delete-all:hover{
+    background-color: rgba(220, 38, 38, 0.395);
 }
 
 #taskbox {
