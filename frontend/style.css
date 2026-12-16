@@ -8,8 +8,12 @@ body {
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
-button {
+button, dialog, form {
     font-family: inherit;
+}
+
+button {
+    border-radius: 6px;
 }
 
 #title {
@@ -32,27 +36,35 @@ button {
     justify-content: space-between;
 }
 
-#add-task{
+#add-task, #confirm-form{
     background-color: rgb(22, 163, 74);
 }
 
-#add-task:hover{
+#add-task:hover, #confirm-form:hover{
     background-color: rgba(22, 163, 74, 0.415);
 }
 
-#delete-all{
+#delete-all, #cancel-form{
     background-color: rgb(220, 38, 38);
 }
 
-#delete-all:hover{
+#delete-all:hover, #cancel-form:hover{
     background-color: rgba(220, 38, 38, 0.395);
 }
 
+#dialogform-buttons {
+    display:flex;
+    justify-content: space-between;
+    margin-top: 7px;
+}
+
 #taskbox {
-    border: 2px solid white;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
     flex: 1;
     margin-bottom: 20px;
-    overflow: auto;
+    margin-top: 5px;
+    overflow-y: auto;
     overflow-wrap: break-word;
 }
 
