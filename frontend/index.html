@@ -10,13 +10,40 @@
 </head>
 <body>
     <h1 id="title">What to do?</h1>
-    <h2 id="title-description">Add your tasks below here:</h2>
+    <h2 id="title-description">Add your tasks below:</h2>
     <section id="tasks">
         <div id="task-buttons">
-            <button id="add-task">Add</button>
+            <button id="add-task" command="show-modal" commandfor="task-add-dialog">Add</button>
             <button id="delete-all">Delete all</button>
         </div>
-        <div id="taskbox"></div>
+        <dialog id="task-add-dialog">
+            <h3>Create a Task</h3>
+            <form method="dialog">
+                <label for="task-name">Task Name:</label>
+                <br>
+                <input id='task-name' name='name' type="text" required>
+                <br>
+                <label for="task-description">Description (optional):</label>
+                <br>
+                <textarea id='task-description' name="description" value="N/A" placeholder="N/A"></textarea>
+                <br>
+                <label for="do-by-date">Due by:</label>
+                <br>
+                <input type="date">
+                <div id="dialogform-buttons">
+                    <button id="confirm-form">Confirm</button>
+                    <button id="cancel-form">Cancel</button>
+                </div>
+            </form>
+        </dialog>
+        <dialog>
+
+        </dialog>
+        <div id="taskbox">
+            <ul id="task-list">
+                <!--Here is where tasks are added/deleted on clicks-->
+            </ul>
+        </div>
     </section>
 </body>
 </html>
