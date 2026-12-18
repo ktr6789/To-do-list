@@ -8,6 +8,10 @@ body {
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
+html {
+    font-size: clamp(15px, 2vw, 17px);
+}
+
 button, dialog, form {
     font-family: inherit;
 }
@@ -51,6 +55,21 @@ button {
 #delete-all:hover, #cancel-form:hover{
     background-color: rgba(220, 38, 38, 0.395);
 }
+
+#add-task, #delete-all {
+    font-size: clamp(0.5rem, 1.2rem, 1.5rem);
+}
+
+#task-add-dialog {
+    min-width: 20dvw;
+}
+
+#task-add-dialog[open] {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 
 #dialogform-buttons {
     display:flex;
