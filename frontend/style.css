@@ -12,8 +12,9 @@ html {
     font-size: clamp(15px, 2vw, 17px);
 }
 
-button, dialog, form {
+button, dialog, form, label {
     font-family: inherit;
+    color: #393E46;
 }
 
 button {
@@ -67,9 +68,12 @@ button {
 #task-add-dialog[open] {
     display:flex;
     flex-direction: column;
-    align-items: center;
+    align-items: stretch;
 }
 
+#task-add-dialog input, #task-add-dialog textarea {
+    width: 100%;
+}
 
 #dialogform-buttons {
     display:flex;
@@ -78,7 +82,7 @@ button {
 }
 
 #taskbox {
-    border: 1px solid rgb(255, 255, 255);
+    border: 1px solid #F4CE14;
     border-radius: 10px;
     flex: 1;
     margin-bottom: 20px;
@@ -87,3 +91,30 @@ button {
     overflow-wrap: break-word;
 }
 
+#task-list{
+    display:flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    height: stretch;
+}
+
+.task {
+    border-radius: 0.2rem;
+    width: fit-content;
+    color: #393E46;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+summary {
+    margin-bottom: 0.3rem;
+}
+
+.task > p {
+    background-color: #F4CE14;
+    border-radius: 0.5rem;
+    padding: 0.2rem 1rem;
+    margin: 0;
+}
